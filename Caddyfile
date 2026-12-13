@@ -1,5 +1,6 @@
 {
     auto_https off
+    frankenphp
 }
 
 :{$PORT:80} {

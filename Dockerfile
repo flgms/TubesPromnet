@@ -15,3 +15,6 @@ RUN composer dump-autoload --optimize
 COPY Caddyfile /etc/caddy/Caddyfile
 
 RUN chown -R www-data:www-data /app/storage /app/bootstrap/cache
+
+COPY Caddyfile /etc/caddy/Caddyfile
+ENV SERVER_NAME=:80
